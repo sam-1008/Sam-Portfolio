@@ -1,0 +1,18 @@
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Build tools and configs
+prepros-6.config
+.prepros/
+
+# Sass cache
+.sass-cache/
+*.css.map
+*.sass.map
+*.scss.map
